@@ -2,6 +2,7 @@ node_modules/
 
 **.pdf
 !src/**/problem.pdf
+!src/**/solution.pdf
 
 TODO.xlsx
 .~lock.TODO.xlsx#
